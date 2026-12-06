@@ -1,0 +1,35 @@
+/* 英文、数字、比索符号：M6x11 */
+@font-face {
+  font-family: 'PixelFont';
+  src: url('./fonts/M6x11.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  unicode-range: U+0020-007E, U+20B1; /* ASCII + ₱ */
+  size-adjust: 125%;                /* 视觉大小匹配 pixel12 */
+  ascent-override: 88%;             /* 调整基线，使数字与汉字底部更对齐 */
+  descent-override:26 %;            /* 补充下降部空间 */
+}
+
+/* 中文：pixel12 */
+@font-face {
+  font-family: 'PixelFont';
+  src: url('./fonts/pixel12.ttf') format('truetype');
+  size-adjust: 112%;                /* 视觉大小匹配 pixel12 */
+  font-weight: normal;
+  font-style: normal;
+  unicode-range: U+4E00-9FFF, U+3000-303F, U+FF00-FFEF;
+}
+
+/* 总分专用字体（全部字符使用 pixel12） */
+@font-face {
+  font-family: 'PixelScore';
+  src: url('./fonts/M6x11.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeSpeed;
+}
